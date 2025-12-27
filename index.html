@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A physics-based 2D neon futuristic platformer where timing and precision determine survival">
+    <title>Neon Gauntlet - Physics Platformer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <!-- HUD Overlay -->
+        <div class="hud">
+            <div class="hud-left">
+                <div class="score-display">
+                    <span class="label">SCORE</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="combo-display">
+                    <span class="label">COMBO</span>
+                    <span class="value" id="combo">x1.0</span>
+                </div>
+            </div>
+            <div class="hud-right">
+                <div class="precision-display">
+                    <span class="label">PRECISION</span>
+                    <span class="value" id="precision">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Canvas -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Game Over / Victory Screen -->
+        <div class="overlay" id="gameOverlay">
+            <div class="overlay-content">
+                <h1 id="overlayTitle">NEON GAUNTLET</h1>
+                <p id="overlayMessage">Master physics. Perfect timing. Survive.</p>
+                <div class="stats" id="overlayStats"></div>
+                <button class="neon-button" id="startButton">START GAME</button>
+                <div class="controls-hint">
+                    <p>← → MOVE | SPACE/↑ JUMP (hold for higher jump)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="physics.js"></script>
+    <script src="audio.js"></script>
+    <script src="events.js"></script>
+    <script src="game.js"></script>
+</body>
+
+</html>
